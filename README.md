@@ -5,7 +5,7 @@ This is an individual coursework under the module Cryptology and Coding Theory.
 The coursework is about implementing AES Encryption and Decryption on a graphical interface using a programming language of my choice,
 I chose to use Python.
 
-## How to use the program ##
+# How to use the program 
 #### Step 1. Download the 'AES ENCRYPTOR AND DECRYPTOR' to your pc
 #### Step 2. Open VS Studio.
 #### Step 3. Click on File, then Open File.
