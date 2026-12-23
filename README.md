@@ -7,7 +7,7 @@ This is an individual coursework under the module Cryptology and Coding Theory. 
 in your command prompt. If you have Python installed already on your machine, proceed to Step ii.
 #### Step ii. Install the library by typing this command in your command prompt : pip install pycryptodome.
 
-# In Terminal, MACOS
+# In Terminal, macOS
 ## Ensure you have Python installed; if you don't have it, follow the steps below to install Python on your macOS.
 #### Step a. Run this command in the terminal: python3 -m venv venv. If you have Python installed already on your machine, proceed to Step c.
 #### Step b. Then, source venv/bin/activate
