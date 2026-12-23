@@ -14,8 +14,8 @@ in your command prompt. If you have Python installed already on your machine, pr
 #### Step c. Then, pip install pycryptodome
 
 # How to use the program 
-#### Step 1. Download the 'AES ENCRYPTOR AND DECRYPTOR' to your pc
+#### Step 1. Download the 'AES_Encryptor_and_Decryptor.py' to your pc
 #### Step 2. Open VS Studio.
 #### Step 3. Click on File, then Open File.
 #### Step 4. Look for the downloaded file and click on it.
-#### Step 5. Run the Python program AES_Encryptor_and_Decryptor.
+#### Step 5. Run the Python program AES_Encryptor_and_Decryptor.py .
